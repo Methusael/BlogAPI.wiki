@@ -1,0 +1,1 @@
+Add-Migration InitialCreate -Context ApplicationDbContext -Project BlogBackend.Infrastructure -StartupProject BlogBackend.WebApi
